@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-11-25T19:14:35Z"
+    "updated": "2026-12-03T17:17:15Z"
   },
   "albertpark": {
     "practice": 85,
@@ -915,11 +915,45 @@
   },
   "yasmarina": {
     "practice": 90,
-    "qualify": 70,
-    "race": 80,
-    "race_overtake": 85,
+    "qualify": 65,
+    "race": 85,
+    "race_overtake": 90,
     "outlap": 90,
-    "source": "published:2026"
+    "source": "fia:23",
+    "rate_kw_s": 100,
+    "power_limited_m": 3065,
+    "curve_standard": "Base - Standard",
+    "curve_override": "Base - Overtake",
+    "centreline_m": 5281,
+    "curve_alternative": "Alt 1",
+    "alt_zones": [
+      [
+        4300,
+        5000
+      ]
+    ],
+    "speed_zones": [
+      [
+        550,
+        850,
+        270
+      ]
+    ],
+    "reset_zones": [
+      [
+        800,
+        1050
+      ],
+      [
+        5100,
+        5300,
+        "q"
+      ]
+    ],
+    "aliases": [
+      "abudhabi",
+      "yasisland"
+    ]
   },
   "zandvoort": {
     "practice": 90,

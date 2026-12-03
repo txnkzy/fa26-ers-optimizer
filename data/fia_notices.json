@@ -101,6 +101,18 @@
     "imported": "2026-10-11",
     "round": "R14"
   },
+  "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_power_unit_information.pdf": {
+    "circuit": "yasmarina",
+    "event": "2026 ABU DHABI GRAND PRIX",
+    "imported": "2026-12-03",
+    "round": "R23"
+  },
+  "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_power_unit_information_v2.pdf": {
+    "circuit": "yasmarina",
+    "event": "2026 ABU DHABI GRAND PRIX",
+    "imported": "2026-12-03",
+    "round": "R23"
+  },
   "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_power_unit_information.pdf": {
     "circuit": "lasvegas",
     "event": "2026 LAS VEGAS GRAND PRIX",
